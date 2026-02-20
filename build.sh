@@ -1,0 +1,1 @@
+python3 src/main.py "/https://github.com/JHN30/static-site-generator/"
